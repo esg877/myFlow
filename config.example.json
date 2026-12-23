@@ -1,0 +1,44 @@
+{
+  "hotkey": "ctrl+shift+space",
+  "language": "pt",
+  "transcriber": "whisper",
+  "whisper": {
+    "model": "small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "beam_size": 1
+  },
+  "fillers": [
+    "éé",
+    "ééé",
+    "hã",
+    "hum",
+    "uhm"
+  ],
+  "gemini": {
+    "enabled": false,
+    "api_key": "",
+    "model": "gemini-2.5-flash-lite",
+    "timeout_seconds": 20
+  },
+  "ollama": {
+    "enabled": false,
+    "url": "http://localhost:11434",
+    "model": "qwen2.5:latest",
+    "timeout_seconds": 90
+  },
+  "beeps": true,
+  "overlay": true,
+  "min_recording_seconds": 0.4,
+  "max_recording_seconds": 120,
+  "hold_threshold_seconds": 0.5,
+  "meeting": {
+    "server_url": "",
+    "token": "",
+    "microphone": "",
+    "speaker": "",
+    "hotkey": "",
+    "language": "pt",
+    "mode": "online"
+  }
+}

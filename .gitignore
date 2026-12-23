@@ -1,0 +1,12 @@
+# Chaves e ajustes locais (modelo: config.example.json)
+config.json
+config.machine-*.json
+.env
+
+# Notas internas de desenvolvimento
+CLAUDE.md
+APP-MEMORY.md
+.claude/
+
+__pycache__/
+*.log

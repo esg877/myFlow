@@ -1,0 +1,11 @@
+faster-whisper>=1.2
+sounddevice>=0.5
+numpy
+keyboard>=0.13; sys_platform == "win32"
+pynput>=1.7; sys_platform == "linux"
+pyperclip>=1.9
+pystray>=0.19
+Pillow
+requests
+soundcard>=0.4.4
+soundfile>=0.13
